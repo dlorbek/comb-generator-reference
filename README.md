@@ -8,9 +8,9 @@ The primary focus of the project was the **design and development of a custom PC
 
 ## Overview
 
-The device generates a series of regularly spaced frequency components covering the **9 kHz–30 MHz** frequency range. The generated signal is coupled to a loop antenna, allowing it to be transmitted to nearby measurement equipment without requiring a direct electrical connection.
+The device generates a series of regularly spaced frequency components covering the **9 kHz–30 MHz** frequency range. The generated signal is coupled to a loop antenna, allowing it to be transmitted to nearby measurement equipment.
 
-This makes the device useful as a compact reference source for quickly checking the operation and frequency response of measurement equipment such as spectrum analyzers and RF receivers.
+
 
 ### Key Features
 
@@ -61,15 +61,8 @@ After the PCB was assembled and tested, it was integrated into the final enclosu
 
 ![Inside of the device](images/inside.jpg)
 
-The final device was designed to be self-contained and easy to operate. The loop antenna allows the generated frequency comb to be coupled into nearby equipment without requiring a physical electrical connection.
+The final device was designed to be self-contained and easy to operate. The loop antenna allows the generated frequency comb to be coupled into nearby equipment.
 
-## Frequency Comb
-
-The completed device generates a frequency comb covering:
-
-**9 kHz – 30 MHz**
-
-The output consists of multiple discrete frequency components distributed across the specified frequency range. This provides a convenient broadband reference for observing the response of measurement equipment across a wide portion of the spectrum.
 
 ## Measurement Results
 
@@ -90,12 +83,3 @@ Testing of the completed device was performed to verify:
 * Correct operation of the completed assembled device
 
 
-## Project Goal
-
-The goal of this project was to develop not only the frequency-comb generation circuit, but a **complete functional reference device**.
-
-The project therefore covered the full hardware-development process:
-
-**Circuit Design → PCB Design → Assembly → Testing → Device Integration → Measurement**
-
-The final result is a standalone frequency-comb reference device capable of generating and transmitting signals from **9 kHz to 30 MHz** for measurement equipment validation.
