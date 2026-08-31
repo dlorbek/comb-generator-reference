@@ -51,9 +51,9 @@ Particular attention was given to the signal path and power distribution to ensu
 
 ### PCB Schematic
 
-The complete schematic of the developed PCB is available below:
+The complete schematic of the developed PCB is shown below:
 
-**[Open the PCB schematic PDF](CombGenerator/CombGenerator-eng.pdf)**
+![PCB Schematic](images/schematic.PNG)
 
 ## Device Assembly
 
