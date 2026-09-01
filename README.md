@@ -47,7 +47,7 @@ The PCB design process included:
 
 Particular attention was given to the signal path and power distribution to ensure reliable operation of the frequency-comb generator while keeping the PCB compact enough to fit inside the final enclosure.
 
-![Custom PCB](images/pcb.jpg)
+![Custom PCB](images/pcb.JPG)
 
 ### PCB Schematic
 
